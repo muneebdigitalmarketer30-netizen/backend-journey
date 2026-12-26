@@ -1,2 +1,1 @@
-print("Hello Git")
-print("My backend journey started")
+print("My first git project")
